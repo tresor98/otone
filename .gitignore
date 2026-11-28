@@ -1,0 +1,7 @@
+# Allow-list: only the public website files are ever uploaded.
+# Everything else (the offers PDF with university names, original photos, settings) stays private.
+/*
+!/.gitignore
+!/index.html
+!/assets/
+!/.nojekyll
