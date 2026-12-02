@@ -5,7 +5,7 @@
 const CONTACT = {
   whatsapp: "8613123882252",         // international format, digits only
   whatsappDisplay: "+86 131 2388 2252",
-  email: "info@tonehq.com",          // leave empty to hide the email block and buttons
+  email: "info@otonehq.com",          // leave empty to hide the email block and buttons
   address: ""                        // leave empty to hide the office row
 };
 
