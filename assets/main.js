@@ -69,6 +69,7 @@ const CONTACT = {
     const md = $('meta[name="description"]'); if (md) md.content = t("meta.desc");
     $$(".lang-switch button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.lang === lang)));
     $("#fact-from").textContent = fmt(Math.min(...offers.map((o) => o.from)));
+    $$('a[href^="privacy.html"]').forEach((a) => { a.setAttribute("href", `privacy.html?lang=${lang}`); });
     updateContactLinks();
   }
 

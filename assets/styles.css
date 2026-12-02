@@ -367,3 +367,20 @@ figcaption { font-size: .8rem; color: var(--muted); margin-top: 8px; }
 .footer-inner img { height: 34px; width: auto; }
 .credits { font-size: .78rem; }
 .credits a { color: var(--muted); }
+.copy a { color: var(--muted); }
+.copy a:hover { color: var(--orange-ink); }
+
+/* Legal pages */
+.legal-back { margin-left: auto; color: var(--ink-2); text-decoration: none; font-weight: 500; font-size: .95rem; }
+.legal-back:hover { color: var(--orange-ink); }
+.lang-legal { display: inline-flex; }
+.legal { padding-top: 56px; padding-bottom: 80px; }
+.legal-doc { max-width: 46em; }
+.legal-doc h1 { font-size: clamp(2rem, 4vw, 2.8rem); }
+.legal-date { color: var(--muted); margin: 10px 0 32px; font-size: .94rem; }
+.legal-doc h2 { font-size: 1.35rem; margin: 36px 0 10px; }
+.legal-doc p, .legal-doc li { color: var(--ink-2); }
+.legal-doc p + p { margin-top: 12px; }
+.legal-doc ul { padding-left: 20px; margin: 10px 0; }
+.legal-doc li { margin-bottom: 8px; }
+@media (max-width: 520px) { .legal-back { font-size: .85rem; } .legal { padding-top: 36px; } }
